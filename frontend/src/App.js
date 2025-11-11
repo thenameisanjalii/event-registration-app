@@ -70,6 +70,7 @@ function App() {
           </tr>
         </thead>
         <tbody>
+          
           {attendees.map((person) => (
             <tr key={person.id}>
               <td>{person.id}</td>
